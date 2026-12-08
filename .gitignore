@@ -16,6 +16,7 @@ env/
 # Runtime / generated database
 results.db
 *.db
+!Week14_Package/data/capstone_side.db
 
 # W5 temporary working files
 W5_Package/mp1_prompt_lab_working.ipynb
